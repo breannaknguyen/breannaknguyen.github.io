@@ -22,16 +22,15 @@ Moral Change or Noise? On Problems of Aligning AI With Temporally Unstable Human
 ## Moral Cognition
 ::: {.section-card}
 ### Publications
-- **Nguyen, B.K.** & De Brigard, F. (2026) Choice supportive bias in moral decisions. (In Prep)
-
 - **Nguyen, B.K.** & Sinnott-Armstrong, W. (2026) Moral Explainability Across Domains: Justification Norms and the Communicability of Decision Processes. *Proceedings of the Annual Meeting of the Cognitive Science Society, 48*. https://escholarship.org/uc/item/8tv8z92m.
+
+### In Prep
+- **Nguyen, B.K.** & De Brigard, F. (2026) Choice supportive bias in moral decisions.
 :::
 
 ## Modeling Preferences, Judgments, and Expectations
 ::: {.section-card}
 ### Publications
-- **Nguyen, B. K.**, Fuller, M. Sinnott-Armstrong, W., & Murray, S. (2025) The social filtering of reason quality: Evidence from a partisan penalty. https://doi.org/10.31234/osf.io/8pk7z_v4. (In Prep)
-
 - **Nguyen, B. K.**, & Yildirim, I. (2024). An Intuitive Physics Approach to Modeling Melodic Expectation. *Proceedings of the Annual Meeting of the Cognitive Science Society*, 46. https://escholarship.org/uc/item/8ds971xf.
 
 - **Nguyen, B. K.**, & Yildirim. I. (2025) Probabilistic musical forces model: An Intuitive Physics Approach to Modeling
@@ -51,15 +50,18 @@ Melodic Expectation. *Journal of Experimental Psycholog: General*. (Revised and 
     - [DailyMail](https://www.dailymail.co.uk/sciencetech/article-14148507/Scientists-reveal-exactly-makes-badass.html)
     - [IFLScience](https://www.iflscience.com/this-is-how-to-be-a-badass-according-to-science-77015)
     - [KOOL FM](https://1075koolfm.com/what-makes-someone-a-badass/)
+
+### In Prep
+- **Nguyen, B. K.**, Fuller, M. Sinnott-Armstrong, W., & Murray, S. (2025) The social filtering of reason quality: Evidence from a partisan penalty. https://doi.org/10.31234/osf.io/8pk7z_v4.
 :::
 
 ## Mental Health
 ::: {.section-card}
 ### Publications
-- **Nguyen, B.K.** et al., (2026) LLM chatbot use for mental health support across 15 countries: Efficacy, safety, privacy, and impact on human relationships. (In Prep)
-
 - Ratjen, L., Goddard, E., Gilcher, E. B., **Nguyen, B. K.**, Backhaus, A., Kelley, M., Akalaonu, K., Feldman, H. S., Lascurain, M. L., Wyrtzen, N. E., Nyhan, K., Smith, S. S., Lowe, S. R., Prabhu, M., Chen, K., Zimmerman, J. B., and Anastas, P. T. (2024). EnvironMental Health: A Framework for an Emerging Field at the Nexus of Environment and Mental Health Crises. *GeoHealth*. http://dx.doi.org/10.1029/2024GH001254.
 
+### In Prep
+- **Nguyen, B.K.** et al., (2026) LLM chatbot use for mental health support across 15 countries: Efficacy, safety, privacy, and impact on human relationships.
 :::
 
 ## Other
